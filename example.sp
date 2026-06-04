@@ -1,6 +1,6 @@
 { example.sp — exercise every word in the sp-math library }
 
-"./math.sp" :require
+"./math.sp" require
 
 { ----- core ----- }
 
@@ -106,4 +106,4 @@
 0 math/sum-range .    { → 0  }
 10 math/sum-range .   { → 55 }
 
-:bye
+bye!

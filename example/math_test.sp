@@ -2,12 +2,12 @@
 { Run via:  spct example/tests.sp                                           }
 { Or:       spci example/tests.sp                                           }
 
-"math.sp" :require
+"math.sp" require
 
 { Pull in test.sp from the spacelang repo (sibling directory).              }
 { When run through spct the library is already loaded; this is for spci.   }
-"../spacelang/stdlib/str.sp"  :require
-"../spacelang/stdlib/test.sp" :require
+"../spacelang/stdlib/str.sp"  require
+"../spacelang/stdlib/test.sp" require
 
 test/reset
 
@@ -110,4 +110,4 @@ test/reset
 10 math/sum-range 55 "sum 0..10" test/eq
 
 test/summary
-:bye
+bye!
